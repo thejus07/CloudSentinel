@@ -239,6 +239,14 @@ export const LoginPage: React.FC = () => {
             <ShieldCheck className="w-4 h-4 text-[#648CFF]" />
             <span>HTTP-only signed session · Exclusive Admin Access</span>
           </div>
+
+          <div className="mt-4 rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-2.5 text-center text-xs text-slate-300/85">
+            <span className="text-slate-400">Hint — Username: </span>
+            <code className="font-mono font-medium text-white">Admin</code>
+            <span className="mx-2 text-slate-500">·</span>
+            <span className="text-slate-400">Password: </span>
+            <code className="font-mono font-medium text-white">Hello@123</code>
+          </div>
         </motion.div>
       </div>
     </div>
